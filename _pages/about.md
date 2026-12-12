@@ -12,6 +12,8 @@ Thanks for visiting my website! I’m Yilei Li (李颐蕾), a PhD candidate in [
 
 I have an MA in *Linguistics and Applied Linguistics* from Fudan University and a BA in *Teaching Chinese to Speakers of Other Languages* from Shandong University, both in China.
 
-My research and teaching interests include second language development, corpus-assisted discourse analysis, language ideology, place-based language learning, and translanguaging.
+My research interests include second language development, corpus-assisted discourse analysis, language ideology, and translanguaging.
+
+In my Chinese language classes, I implement culturally responsive curriculum, virtual exchange study-abroad projects, and place-based language learning. 
 
 In my free time, I enjoy playing tennis, exploring new places, and trying different foods.
