@@ -16,4 +16,4 @@ My research in this area focuses on learners' development in Chinese syntax and 
 
 I am also interested in the role of language beyond formal education, especially in everyday transnational contexts.
 
-My dissertation (ongoing) focuses on Yiwu, an international trading city in China, and examines how grassroots actors engage in globalization through translanguaging practices and how language ideologies mediate their language use and learning.
+My dissertation (ongoing) focuses on Yiwu, an international trading city in China, and examines how grassroots actors engage in globalization through translanguaging practices and how language ideologies mediate their language use and learning. This project is founded by Center for Middle Eastern Studies at University of Arizona.
