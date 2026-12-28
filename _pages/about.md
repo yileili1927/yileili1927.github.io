@@ -7,7 +7,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-## Welcome 欢迎 歡迎
+# Welcome 欢迎 歡迎
 
 Thanks for visiting my website! I’m Yilei Li (李颐蕾), currently a PhD candidate in [*East Asian Studies*](https://eas.arizona.edu/) at the University of Arizona, with minors in [*Second Language Acquisition and Teaching*](https://slat.arizona.edu/#:~:text=Welcome%20to%20the%20Second%20Language) and in [*Linguistic Anthropology*](https://anthropology.arizona.edu/linguistic-anthropology).
 
