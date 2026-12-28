@@ -7,7 +7,7 @@ hide_page_title: true
 ---
 
 {% if site.author.googlescholar %}
-You can also find my articles on [Google Scholar]({{ site.author.googlescholar }}).
+You can find my articles on [Google Scholar]({{ site.author.googlescholar }}).
 {% endif %}
 {% if site.author.orcid %}
 You can also view [my ORCID profile]({{ site.author.orcid }}).
