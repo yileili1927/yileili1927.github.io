@@ -21,4 +21,4 @@ hide_page_title: true
 ## Fudan University, China
 
 - Intermediate Chinese Writing
-- Chinese Pop Culture (HSK Intensive Chinese Program)
+- Chinese Popular Culture (HSK Intensive Chinese Program)
